@@ -25,6 +25,7 @@ Estudante de **Ciência da Computação** na **UNIMAR – Marília** (4º semest
 - [ApiJogos](https://github.com/BrunohFurlan/ApiJogos) – API REST em C# com ASP.NET Core, Entity Framework Core e SQLite para cadastro e consulta de jogos
 - [representacoes-de-grafos](https://github.com/BrunohFurlan/representacoes-de-grafos) – lista de adjacência, matriz de adjacência e lista de arestas em Python
 - [bfs-grafos](https://github.com/BrunohFurlan/bfs-grafos) – busca em largura (BFS) e menor caminho em grafos
+- [dijkstra-grafos](https://github.com/BrunohFurlan/dijkstra-grafos) – algoritmo de Dijkstra sobre lista de adjacência em Python
 
 ## Contato
 
